@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+.status-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 24px;
+}
+
+.status-page h1 {
+    font-size: 80px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+.status-page h2 {
+    margin-bottom: 12px;
+}
+
+.status-page p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.status-page a {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+}
+
+.status-page a:hover {
+    background-color: #1d4ed8;
+    color: white;
+}

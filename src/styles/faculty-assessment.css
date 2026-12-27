@@ -1,0 +1,452 @@
+
+.faculty-assessment {
+    width: 100%;
+    padding: 24px;
+    color: #1e293b;
+}
+
+.faculty-assessment-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.faculty-assessment-heading h2 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.faculty-assessment-heading p {
+    margin: 0;
+    color: #718096;
+}
+
+.faculty-assessment-primary,
+.faculty-assessment-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.faculty-assessment-primary {
+    background: #3157d5;
+    color: white;
+}
+
+.faculty-assessment-primary:hover {
+    background: #2445b5;
+    color: white;
+}
+
+.faculty-assessment-secondary {
+    background: #edf2f7;
+    color: #334155;
+}
+
+.faculty-assessment-toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.faculty-assessment-toolbar input,
+.faculty-assessment-toolbar select {
+    min-width: 0;
+    padding: 11px 14px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    outline: none;
+    background: white;
+}
+
+.faculty-assessment-toolbar input {
+    flex: 1;
+}
+
+.faculty-assessment-toolbar input:focus,
+.faculty-assessment-toolbar select:focus,
+.faculty-assessment-form-section input:focus,
+.faculty-assessment-form-section textarea:focus {
+    border-color: #3157d5;
+}
+
+.faculty-assessment-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: white;
+}
+
+.faculty-assessment-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+}
+
+.faculty-assessment-table th,
+.faculty-assessment-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+.faculty-assessment-table th {
+    background: #f8fafc;
+    color: #64748b;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.faculty-assessment-table td strong {
+    display: block;
+    color: #1e293b;
+}
+
+.faculty-assessment-table td small {
+    display: block;
+    margin-top: 5px;
+    color: #718096;
+}
+
+.faculty-assessment-status,
+.faculty-score {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.faculty-assessment-status.published,
+.score-pass {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.faculty-assessment-status.draft {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.score-low {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.faculty-assessment-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+}
+
+.faculty-assessment-actions a,
+.faculty-assessment-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    border: none;
+    background: transparent;
+    color: #3157d5;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.faculty-assessment-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.faculty-assessment-actions .delete-action {
+    color: #dc3545;
+}
+
+.faculty-assessment-empty {
+    padding: 28px;
+    text-align: center;
+    color: #64748b;
+}
+
+.faculty-assessment-error {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.faculty-assessment-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.faculty-assessment-pagination button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 7px;
+    background: #edf2f7;
+    color: #334155;
+}
+
+.faculty-assessment-pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.faculty-assessment-form-section {
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: white;
+}
+
+.faculty-assessment-form-section > h3 {
+    margin: 0 0 22px;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.faculty-assessment-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.faculty-assessment-form-section label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.faculty-assessment-form-section input,
+.faculty-assessment-form-section textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.faculty-assessment-form-section textarea {
+    resize: vertical;
+}
+
+.faculty-assessment-form-grid .full-width {
+    grid-column: 1 / -1;
+}
+
+.faculty-assessment-question-heading,
+.faculty-question-header,
+.faculty-submission-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.faculty-assessment-question-heading {
+    margin-bottom: 22px;
+}
+
+.faculty-assessment-question-heading h3,
+.faculty-submission-toolbar h3 {
+    margin: 0 0 5px;
+    font-size: 19px;
+}
+
+.faculty-assessment-question-heading p {
+    margin: 0;
+    color: #718096;
+    font-size: 14px;
+}
+
+.faculty-question-card {
+    padding: 22px;
+    margin-bottom: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.faculty-question-header {
+    margin-bottom: 20px;
+}
+
+.faculty-question-header h4 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.faculty-question-remove,
+.faculty-option-remove {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 10px;
+    border: none;
+    border-radius: 6px;
+    background: #fee2e2;
+    color: #b91c1c;
+    cursor: pointer;
+}
+
+.faculty-option-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 22px 0 12px;
+}
+
+.faculty-option-heading span {
+    color: #718096;
+    font-size: 13px;
+}
+
+.faculty-option-row {
+    display: grid;
+    grid-template-columns: 22px minmax(0, 1fr) 36px;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.faculty-option-row input[type="radio"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #3157d5;
+}
+
+.faculty-option-row .faculty-option-remove {
+    justify-content: center;
+    padding: 9px;
+}
+
+.faculty-add-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 0;
+    border: none;
+    background: transparent;
+    color: #3157d5;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.faculty-question-marks {
+    max-width: 180px;
+    margin-top: 18px;
+}
+
+.faculty-assessment-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.faculty-assessment-form-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.faculty-assessment-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.faculty-assessment-summary > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: white;
+}
+
+.faculty-assessment-summary span {
+    color: #718096;
+    font-size: 13px;
+}
+
+.faculty-assessment-summary strong {
+    overflow-wrap: anywhere;
+}
+
+.faculty-submission-toolbar {
+    margin-bottom: 16px;
+}
+
+@media (max-width: 900px) {
+    .faculty-assessment-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .faculty-assessment {
+        padding: 14px;
+    }
+
+    .faculty-assessment-heading,
+    .faculty-assessment-toolbar,
+    .faculty-assessment-question-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .faculty-assessment-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .faculty-assessment-form-grid .full-width {
+        grid-column: auto;
+    }
+
+    .faculty-assessment-form-section {
+        padding: 16px;
+    }
+
+    .faculty-assessment-summary {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .faculty-question-card {
+        padding: 14px;
+    }
+
+    .faculty-assessment-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .faculty-assessment-form-actions > * {
+        width: 100%;
+    }
+}
