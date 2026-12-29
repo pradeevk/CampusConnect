@@ -1,59 +1,15 @@
-<<<<<<< HEAD
-
-# Frontend
 Frontend/node_modules/
 Frontend/dist/
 Frontend/.env
 Frontend/.env.local
 
-# Backend
 Backend/target/
 Backend/uploads/
 Backend/src/main/resources/application.properties
 
-# IDE
 .idea/
 .vscode/
 *.iml
-
-# Operating system
+*.log
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-=======
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
-.vscode/
->>>>>>> 6f4cb0953e2f9d83ecd8562fd0403c3bf3e9a797
